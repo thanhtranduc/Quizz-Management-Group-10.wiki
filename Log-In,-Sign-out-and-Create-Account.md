@@ -1,0 +1,3 @@
+- Using PHP create log in, sign out screen
+- Create user name password using mysql
+- Connected, linking database from PHP mysql
