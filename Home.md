@@ -5,4 +5,4 @@ _email:_ ThanhTranIT@gmail.com
 ### Võ Thanh Tùng
 _email:_ thanhtungka91@gmail.com
 ### Hy Trường Sơn
-_email:_sonht_56@vnu.edu.vn
+_email:_ sonht_56@vnu.edu.vn
